@@ -1,17 +1,4 @@
 @charset "UTF-8";
-/*!
-=========================================================
-* LeadMark Landing page
-=========================================================
-
-* Copyright: 2019 DevCRUD (https://devcrud.com)
-* Licensed: (https://devcrud.com/licenses)
-* Coded by www.devcrud.com
-
-=========================================================
-
-* The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-*/
 @import url("https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i");
 :root {
   --blue: #007bff;
@@ -11586,6 +11573,14 @@ textarea.form-control {
 .navbar {
   -webkit-transition: all, 0.3s;
   transition: all, 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-logos {
+  display: flex;
+  width: 50vw;
+  justify-content: space-evenly;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -11757,12 +11752,29 @@ textarea.form-control {
   align-items: center;
 }
 
+.footer-data {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start !important;
+}
+
 .footer-info {
-  height: 30vh;
-  width: 20vw;
+  width: fit-content;
+}
+
+.quick-link:hover {
+  color: #ff6e42 !important;
 }
 
 .footer-info > p:hover {
+  color: #ff6e42;
+}
+
+.fa-brands {
+  font-size: 22px;
+  color: white;
+}
+.fa-brands:hover {
   color: #ff6e42;
 }
 
@@ -11831,9 +11843,27 @@ textarea.form-control {
   position: relative;
   height: 100vh;
   min-height: 500px;
-  background: url(../imgs/header.jpg) no-repeat center center fixed;
+  background: url(../imgs/mysore1.jpeg) no-repeat center center fixed;
   background-size: cover;
   overflow: hidden;
+}
+
+.image-fader img:nth-of-type(1) {
+  animation-delay: 6s;
+}
+.image-fader img:nth-of-type(2) {
+  animation-delay: 4s;
+}
+.image-fader img:nth-of-type(3) {
+  animation-delay: 2s;
+}
+.image-fader img:nth-of-type(4) {
+  animation-delay: 0;
+}
+
+.intro {
+  font-size: 16px;
+  text-align: left !important;
 }
 
 .header .overlay {
@@ -11871,6 +11901,12 @@ textarea.form-control {
   word-spacing: 10px;
   text-align: center;
   opacity: 0.8;
+}
+
+@media (max-width: 520px) {
+  .welcome {
+    margin-bottom: 0 !important;
+  }
 }
 
 .header .overlay .title {
@@ -12025,7 +12061,7 @@ textarea.form-control {
 }
 
 .section .section-subtitle {
-  font-size: calc(16px + (13 - 13) * ((100vw - 320px) / (1200 - 320)));
+  font-size: calc(22px + (13 - 13) * ((100vw - 320px) / (1200 - 320)));
   font-weight: 400;
   margin-bottom: 0px;
   opacity: 0.9;
@@ -12033,11 +12069,47 @@ textarea.form-control {
   line-height: 25px;
 }
 
+.section .section-para {
+  font-size: calc(16px + (13 - 13) * ((100vw - 320px) / (1200 - 320)));
+  text-align: left;
+}
+
+.about-divs {
+  border: 2px solid #ff6e42;
+  margin-bottom: 15px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+iframe {
+  height: 30vh;
+  width: 35vw;
+}
+
+.section .section-subheading {
+  font-size: calc(10px + (30 - 20) * ((100vw - 320px) / (1200 - 320)));
+  padding-bottom: 7px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+@media (max-width: 576px) {
+  .section .section-subheading {
+    font-size: calc(18px + (30 - 20) * ((100vw - 320px) / (1200 - 320)));
+    padding-bottom: 7px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    text-align: center;
+  }
+}
+
 .section .section-title {
   font-size: calc(20px + (30 - 20) * ((100vw - 320px) / (1200 - 320)));
   padding-bottom: 7px;
   margin-bottom: 15px;
   font-weight: 600;
+  text-align: center;
 }
 
 .section .components-section-title {
@@ -12080,7 +12152,7 @@ textarea.form-control {
 
 .section.has-img-bg {
   position: relative;
-  background: url(../imgs/section.jpg) no-repeat center top fixed;
+  background: url(../imgs/mysore1.jpeg) no-repeat center top fixed;
   background-size: cover;
   color: #fff;
 }
@@ -12097,7 +12169,7 @@ textarea.form-control {
   top: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.8);
+  background: rgba(0, 0, 0, 0.82);
   z-index: 1;
 }
 
