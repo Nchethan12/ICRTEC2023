@@ -11579,9 +11579,29 @@ textarea.form-control {
 
 .navbar-logos {
   display: flex;
-  width: 50vw;
+  width: 60vw;
+  flex-wrap: wrap;
   margin: 0 auto;
   justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 520px) {
+  .navbar-brand > img {
+    display: none;
+  }
+  .navbar-logos {
+    margin: 0 !important;
+  }
+  .icrtec-logo {
+    display: inline !important;
+  }
+  .navbar-toggler {
+    margin: 0 !important;
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -11600,7 +11620,8 @@ textarea.form-control {
 }
 
 .navbar .navbar-brand img {
-  width: 60px;
+  width: 7.5rem;
+  height: 2rem;
 }
 
 .navbar .nav-link {
