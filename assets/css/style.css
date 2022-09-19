@@ -5247,7 +5247,7 @@ input[type="button"].btn-block {
 .navbar-light .navbar-nav .active > .nav-link,
 .navbar-light .navbar-nav .nav-link.show,
 .navbar-light .navbar-nav .nav-link.active {
-  color: rgba(0, 0, 0, 0.9);
+  color: #ff6e42 !important;
 }
 
 .navbar-light .navbar-toggler {
@@ -12059,6 +12059,26 @@ textarea.form-control {
   padding: 80px 0;
 }
 
+.callforpaper {
+  margin-top: 7rem;
+}
+
+@media (max-width: 520px) {
+  .callforpaper {
+    margin-top: 2rem;
+  }
+}
+@media (max-width: 768px) {
+  .callforpaper {
+    margin-top: 1rem;
+  }
+}
+@media (max-width: 992px) {
+  .callforpaper {
+    margin-top: 8rem;
+  }
+}
+
 .section:nth-child(even) {
   background: #f5f8fc;
 }
@@ -12178,6 +12198,14 @@ iframe {
   background: url(../imgs/mysore1.jpeg) no-repeat center top fixed;
   background-size: cover;
   color: #fff;
+}
+
+#call-to-action-cfp {
+  position: relative;
+  background: url(../imgs/) no-repeat center top fixed;
+  background-size: cover;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.9);
 }
 
 .section.has-img-bg * {
