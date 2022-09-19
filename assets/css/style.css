@@ -4926,10 +4926,10 @@ input[type="button"].btn-block {
 }
 
 .navbar-toggler {
-  padding: 0.25rem 0.75rem;
+  padding: 0.15rem 0.5rem;
   font-size: 1.25rem;
   line-height: 1;
-  background-color: transparent;
+  background-color: white;
   border: 1px solid transparent;
   border-radius: 0.1rem;
 }
@@ -11580,7 +11580,8 @@ textarea.form-control {
 .navbar-logos {
   display: flex;
   width: 50vw;
-  justify-content: space-evenly;
+  margin: 0 auto;
+  justify-content: space-between;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -11624,12 +11625,12 @@ textarea.form-control {
 .navbar.custom-navbar.affix {
   padding-top: 0.4rem;
   padding-bottom: 0.4rem;
-  background: #fff;
-  border-bottom: 1px solid #dee2e6;
+  background: #000;
+  /* border-bottom: 1px solid #dee2e6; */
 }
 
 .navbar.custom-navbar.affix .nav-link {
-  color: #444;
+  color: #fff;
 }
 
 .navbar.custom-navbar.affix .nav-link:hover {
