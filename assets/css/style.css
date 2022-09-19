@@ -12073,7 +12073,7 @@ textarea.form-control {
     margin-top: 1rem;
   }
 }
-@media (max-width: 992px) {
+@media (min-width: 992px) {
   .callforpaper {
     margin-top: 8rem;
   }
