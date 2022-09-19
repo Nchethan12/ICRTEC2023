@@ -12111,6 +12111,12 @@ textarea.form-control {
   line-height: 25px;
 }
 
+@media (max-width: 520px) {
+  .table-class {
+    margin: 7px !important;
+  }
+}
+
 .section .section-para {
   font-size: calc(16px + (13 - 13) * ((100vw - 320px) / (1200 - 320)));
   text-align: left;
