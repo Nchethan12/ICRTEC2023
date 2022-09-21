@@ -11586,6 +11586,11 @@ textarea.form-control {
   align-items: center;
 }
 
+.icrtec-logo {
+  height: fit-content !important;
+  width: 6rem !important;
+}
+
 @media (max-width: 520px) {
   .navbar-brand > img {
     display: none;
@@ -11630,9 +11635,31 @@ textarea.form-control {
   font-weight: 600;
 }
 
+.header-info {
+  z-index: 1;
+  position: absolute;
+  top: 20rem;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.reg-btn {
+  width: fit-content;
+}
+
 .navbar.custom-navbar {
-  padding-top: 1.5rem;
-  padding-bottom: 1.5rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 520px) {
+  .navbar.custom-navbar {
+    padding-top: 0.5rem;
+  }
 }
 
 .navbar.custom-navbar .nav-link {
@@ -11866,9 +11893,23 @@ textarea.form-control {
   position: relative;
   height: 100vh;
   min-height: 500px;
-  background: url(../imgs/headerImg.png) no-repeat center center fixed;
+  /* background: url(../imgs/headerImg.png) no-repeat center center fixed; */
   background-size: cover;
   overflow: hidden;
+}
+
+@media (max-width: 520px) {
+  .header {
+    position: relative;
+    height: 35vh;
+    min-height: 200px;
+    /* background: url(../imgs/headerImg.png) no-repeat center center fixed; */
+    background-size: cover;
+    overflow: hidden;
+  }
+  .mouse-icon {
+    display: none !important;
+  }
 }
 
 .image-fader img:nth-of-type(1) {
@@ -12160,6 +12201,17 @@ iframe {
   text-align: center;
 }
 
+@media (max-width: 520px) {
+  .section .section-title {
+    font-size: calc(20px + (30 - 20) * ((100vw - 320px) / (1200 - 320)));
+    padding-bottom: 7px;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    text-align: center;
+  }
+}
+
 .section .components-section-title {
   font-size: calc(18px + (23 - 18) * ((100vw - 320px) / (1200 - 320)));
   margin-bottom: 15px;
@@ -12200,7 +12252,7 @@ iframe {
 
 .section.has-img-bg {
   position: relative;
-  background: url(../imgs/headerImg.png) no-repeat center top fixed;
+  background: url(../imgs/mysore1.jpeg) no-repeat center top fixed;
   background-size: cover;
   color: #fff;
 }
