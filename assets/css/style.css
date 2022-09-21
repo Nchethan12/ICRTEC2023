@@ -11866,7 +11866,7 @@ textarea.form-control {
   position: relative;
   height: 100vh;
   min-height: 500px;
-  background: url(../imgs/mysore1.jpeg) no-repeat center center fixed;
+  background: url(../imgs/headerImg.png) no-repeat center center fixed;
   background-size: cover;
   overflow: hidden;
 }
@@ -12200,7 +12200,7 @@ iframe {
 
 .section.has-img-bg {
   position: relative;
-  background: url(../imgs/mysore1.jpeg) no-repeat center top fixed;
+  background: url(../imgs/headerImg.png) no-repeat center top fixed;
   background-size: cover;
   color: #fff;
 }
